@@ -39,8 +39,12 @@
 
 + veni-roldanillo . PWA bilingüe con los restaurantes de Roldanillo
                     menús · mapa · pedidos por WhatsApp sin comisión
+                    Laravel 13 · Vue 3 + TS · PostGIS · Meilisearch · Docker
+                    ✅ MVP completo — v0.10.0 · 52 ADRs · CI/CD
 
 + veni-mapa ....... Mapa propio: OpenStreetMap → PMTiles + MapLibre
+                    rutas a pie y en carro calculadas en el teléfono (A*)
+                    🗺️ demo: wokerjj.github.io/veni-mapa
 ```
 
 ## `$ ls -la ~/proyectos`
@@ -48,8 +52,8 @@
 | | Proyecto | Qué hace | Stack |
 |:-:|---|---|---|
 | 🤖 | [**resolvia**](https://github.com/WokerJJ/resolvia) | Helpdesk inteligente para soporte TI con RAG y LLM local | `NestJS` `React` `pgvector` `Docker` |
-| 🍽️ | [**veni-roldanillo**](https://github.com/WokerJJ/veni-roldanillo) | PWA bilingüe de restaurantes con pedidos por WhatsApp | `TypeScript` `PWA` |
-| 🗺️ | [**veni-mapa**](https://github.com/WokerJJ/veni-mapa) | Mapa vectorial propio en PMTiles para Vení | `MapLibre` `PMTiles` `OSM` |
+| 🍽️ | [**veni-roldanillo**](https://github.com/WokerJJ/veni-roldanillo) | PWA bilingüe con todos los restaurantes de Roldanillo: menús, mapa, rutas y pedidos por WhatsApp sin comisión. MVP completo (v0.10.0) | `Laravel 13` `Vue 3` `PostGIS` `Docker` |
+| 🗺️ | [**veni-mapa**](https://github.com/WokerJJ/veni-mapa) | Mapa vectorial propio desde OpenStreetMap, con rutas en el dispositivo · [demo](https://wokerjj.github.io/veni-mapa/) | `MapLibre` `PMTiles` `TypeScript` |
 | 🔐 | [**control-accesos-laravel**](https://github.com/WokerJJ/control-accesos-laravel) | Control de accesos institucional: ingresos, casilleros con transacciones `FOR UPDATE`, reportes PDF/Excel y dashboard | `Laravel 13` `MySQL` `Pest` `Docker` |
 | 🩺 | [**diagnostico-vm-zabbix**](https://github.com/WokerJJ/diagnostico-vm-zabbix) | GUI de diagnóstico de VMs y hosts integrada con Zabbix, histórico y reportes | `Python` `Tkinter` `PostgreSQL` |
 | 🏋️ | [**vitality-gym**](https://github.com/WokerJJ/vitality-gym) | Gestión de membresías de gimnasio con triggers, vistas y procedimientos | `Node.js` `Express` `MySQL` |
